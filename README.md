@@ -44,4 +44,3 @@ If you have a problem that fits, reach out.
 
 ---
 
-*Currently based in Lagos, Nigeria. Works async across timezones.*

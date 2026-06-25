@@ -22,9 +22,7 @@ A from-scratch guide to building semantic search and a FAQ chatbot using embeddi
 
 ## What I'm building now
 
-- Porting gmsg to Go
-- A Telegram/WhatsApp bot service for small businesses — clean deployment, structured logs, no technical wrangling for the customer
-
+- ### [gmsg](https://github.com/olorikendrick/gmsg)
 ---
 
 ## Writing
